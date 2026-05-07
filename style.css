@@ -1,0 +1,74 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-size: large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-image: url("erdo.jpg");
+    background-repeat: no-repeat;
+    background-size: fit;
+}
+main {
+    max-width: 1000px;
+    margin: auto;
+        padding: 20px;    
+}
+header {
+position: sticky;
+  top: 0;
+}
+nav ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    list-style: none;
+}
+nav li {
+    padding: 10px;
+}
+nav {
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    background-color: rgb(45, 94, 78);
+}
+
+img {
+    max-width: 100%;
+}
+
+.card {
+    display: grid;
+    grid-template-columns: 1fr 1fr ;
+    margin: 10px;
+    padding: 20px;
+    border: solid black;
+    border-radius: 10px;
+    background-color: aliceblue;
+}
+p {
+    padding: 20px;
+}
+h2 {
+    border: solid black;
+    border-radius: 10px;
+    margin-top: 30px;
+    padding: 20px;
+    background-color: aliceblue;
+}
+a {
+    text-decoration: none;
+    color: black;
+}
+
+a:hover{
+    padding: 20px;
+    background-color: rgba(45, 153, 72, 0.637);
+}
+footer {
+    border-radius: 10px;
+    padding: 20px;
+    background-color: rgb(45, 94, 78);
+    text-align: center;
+}
